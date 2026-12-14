@@ -93,3 +93,5 @@
 
 @media(max-width:980px){.home-hero{padding-top:142px;padding-bottom:68px}.hero-art{min-height:460px}.interest-section{padding:82px 0}}
 @media(max-width:560px){.home-hero{padding-top:126px;padding-bottom:58px}.hero-art{min-height:350px}.home-section,.interest-section{padding:72px 0}.chapter-heading{margin-bottom:34px}.bento-journal{min-height:450px;padding:28px}.memory-section,.ritual-section{padding:70px 0}.memory-intro{margin-bottom:30px}.catalog-panel{min-height:280px}.catalog-panel h3{margin-top:62px}.ritual-heading{margin-bottom:30px}.taste-panel.is-active,.taste-panel:hover,.taste-panel:focus-visible{min-height:250px}.home-cta{padding:60px 0 30px}.home-page .site-footer{padding:18px 0 24px}}
+
+.hero-note a { color: var(--home-ink); font-weight: 700; }
