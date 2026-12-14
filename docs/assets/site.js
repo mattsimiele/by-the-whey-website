@@ -77,8 +77,10 @@ function renderHeader() {
 
   const beta = document.createElement('a');
   beta.className = 'nav-cta';
-  beta.href = 'mailto:support@thecurdnerd.com?subject=Join%20the%20By%20the%20Whey%20beta';
-  beta.textContent = 'Join the beta';
+  beta.href = activeSection === 'home'
+    ? 'https://apps.apple.com/us/app/by-the-whey/id6794764457'
+    : 'mailto:support@thecurdnerd.com?subject=Join%20the%20By%20the%20Whey%20beta';
+  beta.textContent = activeSection === 'home' ? 'Download for iPhone' : 'Join the beta';
   menu.append(beta);
   if (account) menu.append(account);
 
@@ -142,7 +144,7 @@ function renderFooter() {
 
   const copyright = document.createElement('p');
   copyright.className = 'copyright';
-  copyright.textContent = `© ${new Date().getFullYear()} The Curd Nerd LLC. By the Whey is currently in beta.`;
+  copyright.textContent = `© ${new Date().getFullYear()} The Curd Nerd LLC.${currentSection(window.location.pathname) === 'home' ? '' : ' By the Whey is currently in beta.'}`;
   shell.append(lead, grid, copyright);
   footer.replaceChildren(shell);
 }
